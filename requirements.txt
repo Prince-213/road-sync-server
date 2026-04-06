@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pytesseract
+Pillow
+rapidfuzz
+python-dateutil
+google-genai
+python-dotenv
