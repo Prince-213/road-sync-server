@@ -2,6 +2,8 @@ import sys
 import os
 from utils.ocr import extract_text_from_image, validate_document_data
 
+""" hello """
+
 def main():
     if len(sys.argv) < 2:
         print("Usage: python test_ocr.py <image_path> [person_name]")
